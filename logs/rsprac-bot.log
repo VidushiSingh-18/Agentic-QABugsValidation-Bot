@@ -1,0 +1,169 @@
+[2026-03-18T19:04:25.839Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:05:48.563Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:06:50.390Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:08:42.770Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:08:43.637Z] [INFO] Found 0 QA-Ready issues in RSPRAC
+[2026-03-18T19:08:43.638Z] [INFO] QA Bot run complete.
+[2026-03-18T19:10:48.235Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:10:48.980Z] [INFO] Found 3 QA-Ready issues in RSPRAC
+[2026-03-18T19:10:48.980Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:10:50.173Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:10:50.174Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:10:50.802Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:10:50.802Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:10:51.412Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:10:51.413Z] [INFO] QA Bot run complete.
+[2026-03-18T19:15:44.192Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:15:44.913Z] [INFO] Found 3 QA-Ready issues in RSPRAC
+[2026-03-18T19:15:44.913Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:15:46.753Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:15:46.753Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:15:48.281Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:15:48.282Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:15:49.715Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:15:49.716Z] [INFO] QA Bot run complete.
+[2026-03-18T19:23:17.492Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:23:18.036Z] [INFO] Found 0 QA-Ready issues in RSPRAC
+[2026-03-18T19:23:18.037Z] [INFO] QA Bot run complete.
+[2026-03-18T19:23:31.860Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:23:32.371Z] [INFO] Found 0 QA-Ready issues in RSPRAC
+[2026-03-18T19:23:32.371Z] [INFO] QA Bot run complete.
+[2026-03-18T19:25:29.238Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:25:29.808Z] [INFO] Found 3 QA-Ready issues in RSPRAC
+[2026-03-18T19:25:29.809Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:25:31.279Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:25:31.279Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:25:32.577Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:25:32.578Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:25:34.114Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:25:34.114Z] [INFO] QA Bot run complete.
+[2026-03-18T19:28:12.391Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:28:13.050Z] [INFO] Found 0 QA-Ready issues in RSPRAC
+[2026-03-18T19:28:13.051Z] [INFO] QA Bot run complete.
+[2026-03-18T19:28:38.184Z] [INFO] QA Bot started for project: RSPRAC
+[2026-03-18T19:28:38.670Z] [INFO] Found 3 QA-Ready issues in RSPRAC
+[2026-03-18T19:28:38.670Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:28:40.285Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:28:40.286Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:28:41.506Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:28:41.507Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:28:42.735Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:28:42.735Z] [INFO] QA Bot run complete.
+[2026-03-18T19:31:07.092Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T19:31:07.771Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T19:31:07.771Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:31:09.595Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:31:10.706Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T19:31:10.706Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:31:11.945Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:31:12.790Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T19:31:12.790Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:31:14.000Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:31:15.118Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T19:31:15.118Z] [INFO] QA Bot run complete.
+[2026-03-18T19:38:11.940Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T19:38:12.587Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T19:38:12.588Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:38:14.567Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:38:15.802Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T19:38:15.802Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:38:17.080Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:38:18.138Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T19:38:18.139Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:38:19.334Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:38:20.145Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T19:38:20.145Z] [INFO] QA Bot run complete.
+[2026-03-18T19:42:31.272Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T19:42:31.899Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T19:42:31.899Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:42:33.014Z] [ERROR]   ERROR on KAN-6: sk is not defined
+[2026-03-18T19:42:34.140Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T19:42:34.140Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:42:35.061Z] [ERROR]   ERROR on KAN-5: sk is not defined
+[2026-03-18T19:42:36.086Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T19:42:36.087Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:42:36.934Z] [ERROR]   ERROR on KAN-4: sk is not defined
+[2026-03-18T19:42:37.855Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T19:42:37.855Z] [INFO] QA Bot run complete.
+[2026-03-18T19:45:16.971Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T19:45:17.484Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T19:45:17.484Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:45:18.499Z] [ERROR]   ERROR on KAN-6: Cannot read properties of undefined (reading 'completions')
+[2026-03-18T19:45:19.356Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T19:45:19.356Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:45:20.270Z] [ERROR]   ERROR on KAN-5: Cannot read properties of undefined (reading 'completions')
+[2026-03-18T19:45:21.044Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T19:45:21.044Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:45:21.989Z] [ERROR]   ERROR on KAN-4: Cannot read properties of undefined (reading 'completions')
+[2026-03-18T19:45:22.901Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T19:45:22.902Z] [INFO] QA Bot run complete.
+[2026-03-18T19:47:46.713Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T19:47:47.299Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T19:47:47.300Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T19:47:48.934Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:47:49.949Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T19:47:49.950Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T19:47:51.281Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:47:52.406Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T19:47:52.406Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T19:47:54.042Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T19:47:54.958Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T19:47:54.959Z] [INFO] QA Bot run complete.
+[2026-03-18T20:01:51.224Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T20:01:52.217Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T20:01:52.217Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T20:01:53.974Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:01:56.199Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T20:01:56.199Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T20:01:57.630Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:01:58.965Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T20:01:58.984Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T20:02:00.603Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:02:01.826Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T20:02:01.827Z] [INFO] QA Bot run complete.
+[2026-03-18T20:03:36.787Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T20:03:37.486Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T20:03:37.487Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T20:03:39.389Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:03:40.443Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T20:03:40.443Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T20:03:41.808Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:03:42.816Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T20:03:42.817Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T20:03:44.129Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:03:45.050Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T20:03:45.051Z] [INFO] QA Bot run complete.
+[2026-03-18T20:04:58.937Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T20:04:59.623Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T20:04:59.624Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T20:05:01.463Z] [ERROR]   ERROR on KAN-6: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:05:02.575Z] [WARN]   Rolled back KAN-6 → "Ready for QA"
+[2026-03-18T20:05:02.575Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T20:05:04.206Z] [ERROR]   ERROR on KAN-5: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:05:05.178Z] [WARN]   Rolled back KAN-5 → "Ready for QA"
+[2026-03-18T20:05:05.178Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T20:05:06.867Z] [ERROR]   ERROR on KAN-4: 401 Incorrect API key provided: your-ope********here. You can find your API key at https://platform.openai.com/account/api-keys.
+[2026-03-18T20:05:07.889Z] [WARN]   Rolled back KAN-4 → "Ready for QA"
+[2026-03-18T20:05:07.890Z] [INFO] QA Bot run complete.
+[2026-03-18T20:12:09.516Z] [INFO] QA Bot started for project: KAN
+[2026-03-18T20:12:10.511Z] [INFO] Found 3 QA-Ready issues in KAN
+[2026-03-18T20:12:10.511Z] [INFO] Processing: KAN-6 — Login with blank fields should show validation
+[2026-03-18T20:12:31.194Z] [INFO]   Generated 3 test cases for KAN-6
+[2026-03-18T20:12:31.195Z] [INFO]   Running: TC-001 — Login with blank username and password fields
+[2026-03-18T20:12:35.629Z] [INFO]   Result: AI Verified-Pass
+[2026-03-18T20:12:35.630Z] [INFO]   Running: TC-002 — Login with blank username field
+[2026-03-18T20:12:39.364Z] [INFO]   Result: AI Verified-Pass
+[2026-03-18T20:12:39.364Z] [INFO]   Running: TC-003 — Login with blank password field
+[2026-03-18T20:12:42.734Z] [INFO]   Result: AI Verified-Pass
+[2026-03-18T20:12:46.582Z] [INFO]   KAN-6 marked: AI Verified-Pass
+[2026-03-18T20:12:46.583Z] [INFO] Processing: KAN-5 — Login with invalid password should show error
+[2026-03-18T20:12:54.226Z] [INFO]   Generated 1 test cases for KAN-5
+[2026-03-18T20:12:54.226Z] [INFO]   Running: TC-001 — Login with invalid password
+[2026-03-18T20:12:59.953Z] [INFO]   Result: AI Verified-Pass
+[2026-03-18T20:13:03.278Z] [INFO]   KAN-5 marked: AI Verified-Pass
+[2026-03-18T20:13:03.278Z] [INFO] Processing: KAN-4 — Login with valid credentials should succeed
+[2026-03-18T20:13:10.831Z] [INFO]   Generated 1 test cases for KAN-4
+[2026-03-18T20:13:10.831Z] [INFO]   Running: TC-001 — Login with valid credentials should succeed
+[2026-03-18T20:13:22.360Z] [INFO]   Result: AI Verified-Fail
+[2026-03-18T20:13:25.473Z] [INFO]   KAN-4 marked: AI Verified-Fail
+[2026-03-18T20:13:25.473Z] [INFO] QA Bot run complete.
